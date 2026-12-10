@@ -8,3 +8,21 @@
   .hero .hero-copy h1 { font-size: min(13.5vw, 14.5cqw); max-width: none; }
   .hero .hero-copy .hero-offer { font-size: clamp(21px, 5.8vw, 25.5px); }
 }
+
+/* Pricing and commercial-proposal form */
+.booking-form select {
+  color: #202532;
+  background: #eae6dd;
+  border: 1px solid #d4cfc4;
+  border-radius: 5px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 15px;
+  font: 14px Arial, sans-serif;
+}
+@media (min-width: 1000px) {
+  .tariff-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .tariff-card { padding: 28px; }
+  .tariff-card h3 { font-size: 36px; }
+  .tariff-price { font-size: 48px; }
+}
