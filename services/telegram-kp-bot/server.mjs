@@ -9,7 +9,7 @@ const webhookSecret = process.env.TELEGRAM_WEBHOOK_SECRET || createHash('sha256'
   .update(`kira-kp-webhook:${botToken}`)
   .digest('hex');
 const publicBaseUrl = (process.env.PUBLIC_BASE_URL || 'https://events.kira-sekira.ru').replace(/\/$/, '');
-const kpPdfUrl = process.env.KP_PDF_URL || `${publicBaseUrl}/files/KP_Kira_Sekira_Korporativy.pdf`;
+const kpPdfUrl = process.env.KP_PDF_URL || `${publicBaseUrl}/files/KP_Kira_Schmidt_Korporativy.pdf`;
 
 const isConfigured = () => Boolean(botToken && botUsername && webhookSecret && kpPdfUrl);
 
@@ -126,6 +126,13 @@ async function configureWebhook() {
     botUsername = bot.username || '';
   }
   if (!isConfigured()) throw new Error('Telegram bot username is unavailable.');
+  await telegram('setMyName', { name: 'Кира Шмидт — коммерческое предложение' });
+  await telegram('setMyShortDescription', {
+    short_description: 'КП на фотосъёмку корпоративов в Москве',
+  });
+  await telegram('setMyDescription', {
+    description: 'Отправляю коммерческое предложение Киры Шмидт на фотосъёмку корпоративов в Москве.',
+  });
   await telegram('setWebhook', {
     url: `${publicBaseUrl}/api/telegram/webhook`,
     secret_token: webhookSecret,

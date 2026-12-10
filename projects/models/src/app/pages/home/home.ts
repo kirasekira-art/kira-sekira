@@ -65,8 +65,8 @@ export class Home {
           })),
         );
         this.setSeo(
-          model.name ? `${model.name} — Kira Sekira` : 'Kira Sekira',
-          model.description || 'Фотомодель Kira Sekira.',
+          model.name ? `${model.name} — Kira Schmidt` : 'Kira Schmidt',
+          model.description || 'Фотомодель Kira Schmidt.',
           model.main_photo_url || '',
         );
         this.loading.set(false);

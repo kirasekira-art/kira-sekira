@@ -103,7 +103,7 @@ services:
       TELEGRAM_ADMIN_ID: ${TELEGRAM_ADMIN_ID:-}
       TELEGRAM_WEBHOOK_SECRET: ${TELEGRAM_WEBHOOK_SECRET:-}
       PUBLIC_BASE_URL: https://events.kira-sekira.ru
-      KP_PDF_URL: ${KP_PDF_URL:-https://events.kira-sekira.ru/files/KP_Kira_Sekira_Korporativy.pdf}
+      KP_PDF_URL: ${KP_PDF_URL:-https://events.kira-sekira.ru/files/KP_Kira_Schmidt_Korporativy.pdf}
     networks:
       - internal
     restart: unless-stopped

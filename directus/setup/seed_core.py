@@ -79,7 +79,7 @@ def main():
 
     cbody = {
         "phone": "+7 (910) 476-90-29",
-        "telegram": "https://t.me/kirasekira",
+        "telegram": "https://t.me/kira_sekira313",
         "whatsapp": "https://wa.me/79104769029",
         "email": "hello@kira-sekira.ru",
     }

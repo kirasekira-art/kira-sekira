@@ -5,10 +5,10 @@ import { Project } from './pages/project/project';
 export const routes: Routes = [
   {
     path: '',
-    title: 'Фотограф на корпоратив — Кира Секира',
+    title: 'Фотограф на корпоратив — Кира Шмидт',
     component: Home,
   },
-  { path: 'about', title: 'Обо мне — Кира Секира', component: Home, data: { about: true } },
+  { path: 'about', title: 'Обо мне — Кира Шмидт', component: Home, data: { about: true } },
   {
     path: 'portfolio/:slug',
     title: 'project',

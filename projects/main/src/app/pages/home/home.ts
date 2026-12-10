@@ -28,9 +28,9 @@ export class Home {
       const intro=c.introHtml.replace('01 / Подход', '01 / Обо мне').replace('<p class="muted">4 вопроса · КП за 30 минут</p>', '').replace('<p>7 000 ₽/час при заказе от 2-х часов.<br>Съёмка на 1 час — 10 000 ₽.</p>', '').replace('<div class="visual events-hero-photo">', '<div class="visual hero-collage"><div class="hero-triptych"><img src="/assets/DSC_8970.webp" alt="Бокалы на праздничном вечере" width="1000" height="714"><img src="/assets/DSC_2599.webp" alt="Новогодний корпоратив с Дедом Морозом" width="1000" height="666"><img src="/assets/DSC_9890.webp" alt="Гости праздника с именинником" width="1000" height="714"></div>');
       this.homeIntroHtml.set(portrait ? intro.replace(
         /(<section class="dark"><div class="split">)(<small>.*?<\/small>)/,
-        `<section class="dark">$2<div class="split"><div class="approach-portrait"><img src="${portrait}" alt="Кира Секира с камерой" width="1024" height="1280" loading="lazy"></div>`,
+        `<section class="dark">$2<div class="split"><div class="approach-portrait"><img src="${portrait}" alt="Кира Шмидт с камерой" width="1024" height="1280" loading="lazy"></div>`,
       ) : intro);
-      this.title.setTitle(this.about?'Обо мне — Кира Секира':c.seoTitle);
+      this.title.setTitle(this.about?'Обо мне — Кира Шмидт':c.seoTitle);
       this.meta.updateTag({name:'description',content:c.seoDescription});
       this.meta.updateTag({property:'og:title',content:c.seoTitle});
       this.meta.updateTag({property:'og:description',content:c.seoDescription});

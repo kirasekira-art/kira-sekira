@@ -43,8 +43,8 @@ export class Project {
             }
             this.gallery.set(data);
             this.setSeo(
-              data?.title ? `${data.title} — Kira Sekira` : 'Kira Sekira',
-              data?.description || 'Фотогалерея Kira Sekira.',
+              data?.title ? `${data.title} — Kira Schmidt` : 'Kira Schmidt',
+              data?.description || 'Фотогалерея Kira Schmidt.',
               data?.cover_url || '',
             );
             this.loading.set(false);

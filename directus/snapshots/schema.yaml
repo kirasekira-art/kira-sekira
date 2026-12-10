@@ -1081,7 +1081,7 @@ fields:
       name: site_name
       table: main_site
       data_type: character varying
-      default_value: Kira Sekira
+      default_value: Kira Schmidt
       max_length: 255
       numeric_precision: null
       numeric_scale: null

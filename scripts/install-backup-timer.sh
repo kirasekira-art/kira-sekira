@@ -17,7 +17,7 @@ command -v rclone >/dev/null || {
 sudo install -m 0755 scripts/backup.sh "/usr/local/bin/${SERVICE}.sh"
 sudo tee "/etc/systemd/system/${SERVICE}.service" >/dev/null <<EOF
 [Unit]
-Description=Kira Sekira production backup
+Description=Kira Schmidt production backup
 After=docker.service
 Requires=docker.service
 
@@ -30,7 +30,7 @@ EOF
 
 sudo tee "/etc/systemd/system/${SERVICE}.timer" >/dev/null <<EOF
 [Unit]
-Description=Daily Kira Sekira production backup
+Description=Daily Kira Schmidt production backup
 
 [Timer]
 OnCalendar=*-*-* 03:30:00
