@@ -88,9 +88,25 @@ services:
     restart: unless-stopped
     networks:
       - caddy
+      - internal
     labels:
       caddy: events.kira-sekira.ru
       caddy.reverse_proxy: '{{upstreams 80}}'
+
+  inquiry-bot:
+    container_name: kira-inquiry-bot-release
+    image: ${IMAGE_PREFIX:-ghcr.io/kirasekira-art/kira-sekira}-inquiry-bot:release
+    pull_policy: always
+    environment:
+      CLIENT_BOT_TOKEN: ${CLIENT_BOT_TOKEN:-}
+      CLIENT_BOT_USERNAME: ${CLIENT_BOT_USERNAME:-}
+      TELEGRAM_ADMIN_ID: ${TELEGRAM_ADMIN_ID:-}
+      TELEGRAM_WEBHOOK_SECRET: ${TELEGRAM_WEBHOOK_SECRET:-}
+      PUBLIC_BASE_URL: https://events.kira-sekira.ru
+      KP_PDF_URL: ${KP_PDF_URL:-https://events.kira-sekira.ru/files/KP_Kira_Sekira_Korporativy.pdf}
+    networks:
+      - internal
+    restart: unless-stopped
 
   models:
     container_name: kira-models-release
