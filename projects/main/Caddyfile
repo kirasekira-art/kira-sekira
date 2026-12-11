@@ -1,12 +1,15 @@
 :80 {
     root * /srv
     encode gzip
-    handle /api/inquiry {
-        header Content-Type application/json
-        respond "{\"configured\":false}" 200
+    handle /api/* {
+        reverse_proxy inquiry-bot:3000
     }
     handle /images/portrait.webp {
         rewrite * /assets/kira-sekira-corporate-portrait.webp
+        file_server
+    }
+    handle /files/* {
+        rewrite * /events-landing{uri}
         file_server
     }
     @landing path /
